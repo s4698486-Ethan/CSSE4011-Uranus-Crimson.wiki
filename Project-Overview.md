@@ -24,13 +24,13 @@ Controlling a TurtleBot through a USB foot pedal interface using ROS.
 ## Sensor Integration
 
 ### Sensors Used
-Lidar, and foot pedal.
+Lidar, and two Ultrasonics.
 
 ### Data required
-Point cloud and torque.
+Point cloud and distance.
 
 ### Integration
-The foot pedals are connected to the stm32 nucleo board through a USB OTG cable, the nucleo board records the torque of the pedals from a rest position. This data is then sent to the m5core through UART and then sent via ROS communications protocol to the raspberry pi that controls the TurtleBot’s movement and velocity.
+The ultrasonics are connected to the the nucleo board and the ultrasonic board calculates a distance from the two ultrasonics. If a distance of less than 5cm is read on both ultrasonics, this toggles the mode to gesture mode. In this mode specific gestures can be done or data patterns and then the identified gestures are sent of to the TurtleBot. Otherwise the distances of the two ultrasonics is sent to the TurtleBot controlling the motion.
 
 The Lidar is connected to the raspberry pi and then this data is then processed through the raspberry pi to calculate a given distance. This distance is then further processed through a Kalman filter utilizing velocity data to further improve the accuracy of the distance calculated.
 

@@ -1,6 +1,7 @@
 # Project Overview
 
 ## Project and Scenario Description
+Controlling a TurtleBot through a USB foot pedal interface using ROS.
 
 ## KPI
 

@@ -4,11 +4,11 @@
 Controlling a TurtleBot through a USB foot pedal interface using ROS.
 
 ## KPI
--	Moving as a response of foot petal depression. Success for this criteria is described by just having the turtlebot move when either or both foot petals are depressed, with no consideration to speed or direction.
+-	Moving as a response of foot pedal depression. Success for this criteria is described by just having the turtlebot move when either or both foot pedals are depressed, with no consideration to speed or direction.
 
--	Speed control, modifiable by foot petal depression. Success is described by clear speed changes with increasing or decreasing the depression of the foot petal. Specifically, a smooth range of acceleration is experienced when increasingly depressing the foot petal, through until the foot petal is maximally depressed.
+-	Speed control, modifiable by foot pedal depression. Success is described by clear speed changes with increasing or decreasing the depression of the foot pedal. Specifically, a smooth range of acceleration is experienced when increasingly depressing the foot pedal, through until the foot pedal is maximally depressed.
 
--	Direction, dependent on the extent of the depression of each wheel’s corresponding pedal. For example, if the left pedal is fully depressed and the right pedal is not depressed, then there is a maximal left rotation, but if the right pedal is increasingly depressed the rotation will be less left. Success is defined by experiencing smooth increase in one-directional rotation when increasingly depressing one petal, and then a smooth decrease in this same directional rotation as the other petal is increasingly depressed.
+-	Direction, dependent on the extent of the depression of each wheel’s corresponding pedal. For example, if the left pedal is fully depressed and the right pedal is not depressed, then there is a maximal left rotation, but if the right pedal is increasingly depressed the rotation will be less left. Success is defined by experiencing smooth increase in one-directional rotation when increasingly depressing one pedal, and then a smooth decrease in this same directional rotation as the other pedal is increasingly depressed.
 
 -	Staying within the grid. Success for this criteria is described by the turtlebot automatically detecting that it has moved outside of the grid, and then turning around so that it can stay within the grid. Specifically, this means that it ignores foot pedal input until the turtlebot is facing the direction to re-enter the grid.
 

@@ -5,8 +5,6 @@ Controlling a TurtleBot through a USB foot pedal interface using ROS.
 
 ## KPI
 
-## System Overview
-
 ## Sensor Integration
 
 ### Sensors Used

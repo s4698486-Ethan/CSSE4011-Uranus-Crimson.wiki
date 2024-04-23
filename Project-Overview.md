@@ -24,4 +24,6 @@ The Lidar is connected to the raspberry pi and then this data is then processed 
 
 ## Algorithms Schemes used
 
+The algorithm used for data fusion is the Kalman Filter. 
+
 ## DIKW

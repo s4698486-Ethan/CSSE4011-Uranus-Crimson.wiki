@@ -1,7 +1,7 @@
 # Project Overview
 
 ## Project and Scenario Description
-Controlling a TurtleBot through a USB foot pedal interface using ROS.
+Controlling a TurtleBot using ultrasonic proximity and gestures.
 
 ## KPI
 -	Moving as a response of foot pedal depression. Success for this criteria is described by just having the turtlebot move when either or both foot pedals are depressed, with no consideration to speed or direction.

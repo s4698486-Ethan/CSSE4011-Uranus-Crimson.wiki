@@ -36,6 +36,9 @@ The Lidar is connected to the raspberry pi and then this data is then processed 
 
 ## Wireless Network Communication
 The Message Queueing Telemetry Transport (MQTT) protocol will be utilised to establish communication between the M5 core and TurtleBot. The M5 core will publish control data to the TurtleBot based on ultrasonic readings received serially from the nucleo board. The TurtleBot will publish position and velocity data to the M5 Core derived from the onboard LiDAR and wheel encoders.
+
+![network](https://github.com/s4698486-Ethan/CSSE4011-Minerva-Blue/assets/159104045/8f9f98c5-9dea-4d21-afbc-21746702eb75)
+
 ## Algorithms Schemes used
 
 The algorithm used for data fusion is the Kalman Filter. 

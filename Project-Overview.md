@@ -35,7 +35,7 @@ The ultrasonics are connected to the the nucleo board and the ultrasonic board c
 The Lidar is connected to the raspberry pi and then this data is then processed through the raspberry pi to calculate a given distance. This distance is then further processed through a Kalman filter utilizing velocity data to further improve the accuracy of the distance calculated.
 
 ## Wireless Network Communication
-
+The Message Queueing Telemetry Transport (MQTT) protocol will be utilised to establish communication between the M5 core and TurtleBot. The M5 core will publish control data to the TurtleBot based on ultrasonic readings received serially from the nucleo board. The TurtleBot will publish position and velocity data to the M5 Core derived from the onboard LiDAR and wheel encoders.
 ## Algorithms Schemes used
 
 The algorithm used for data fusion is the Kalman Filter. 

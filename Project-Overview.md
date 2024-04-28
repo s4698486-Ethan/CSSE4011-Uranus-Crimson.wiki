@@ -77,6 +77,6 @@ Knowledge:
 -	Weighted data fusion through Kalman filtering combines the exact velocity/acceleration info (beginning from ultrasonic data) and predicted turtlebot position (beginning from LiDAR point cloud) in order to more accurately predict the turtlebot’s position. The weighting of this fusion will depend on the system’s operation mode, as “gesture mode” provides more erratic and less predictable motion, which leads to it being less reliable for position predictions.
 
 Wisdom (actions):
--	Turtlebot’s response to its predicted position being outside of the grid, which is for it to disregard current ultrasonic data and turn around, before re-enabling ultrasonic data.
+-	Turtlebot’s response to its (Kalman filter-generated) predicted position being outside of the grid, which is for it to disregard current ultrasonic data and turn around, before re-enabling ultrasonic data.
 -	When in “normal mode”, the turtlebot’s general motion is a direct consequence of the velocity knowledge calculated from the ultrasonic positions. 
 -	When in gesture mode, the turtlebot will act directly according to the performed gestures.

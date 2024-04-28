@@ -3,6 +3,11 @@
 ## Project and Scenario Description
 Controlling a TurtleBot using ultrasonic proximity and gestures.
 
+## PROJECT SYSTEM OVERVIEW.
+
+![image](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/141535269/716fc1fa-4a23-4052-8b82-4b092b81f0b7)
+
+
 ## KPI
 -	Detection of proximity to ultrasonic sensor. Success for this criteria is described by having each ultrasonic sensor correctly display the distance it is reading on its user interface.
 

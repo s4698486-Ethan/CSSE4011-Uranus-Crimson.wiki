@@ -64,7 +64,10 @@ The Message Queueing Telemetry Transport (MQTT) protocol will be utilised to est
 
 ## Algorithms Schemes used
 
-The algorithm used for data fusion is the Kalman Filter. 
+The algorithm used to determine the position of the turtle bot is data fusion is the Kalman Filter. The Kalman Filter is a recursive mathematical algorithm that estimates the state of a dynamic system from a series of noisy measurements. It's particularly useful for applications where measurements are uncertain or noisy, such as in robotics and navigation systems (like our project). Both the LiDAR measurements and a basic motion model will be used in the Kalman filter to estimate the position of the bot.
+
+![Kalman Filter Diagram](https://www.google.com/url?sa=i&url=https%3A%2F%2Fthekalmanfilter.com%2Fkalman-filter-explained-simply%2F&psig=AOvVaw1UkvCOpA36f9beuufyhKei&ust=1714389986968000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCNCL2sPm5IUDFQAAAAAdAAAAABAE)
+(Source: Franklin, W, 2020)
 
 ## DIKW
 ![image](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/141535269/96a741ba-ff70-4afe-b505-1461a604da92)

@@ -62,6 +62,9 @@ The Message Queueing Telemetry Transport (MQTT) protocol will be utilised to est
 The algorithm used for data fusion is the Kalman Filter. 
 
 ## DIKW
+![image](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/141535269/73238f7f-3ff7-4402-905d-ca945d490f33)
+
+
 Data:
 -	Time of sound wave return from ultrasonic sensors
 -	Point cloud from LiDAR

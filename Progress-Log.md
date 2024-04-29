@@ -7,3 +7,6 @@
 
 ## 26/04/2024
 * Nucleo set up to read from two ultrasonic sensors, one faulty sensor needs to be replaced.
+
+## 25/04/2024
+* Wiki completed, which provides a clear outline of the task, from the impact of all used sensors (and their integration within the project), to the ways in which elements of our design will communicate and interface. With the project formally laid out, more tangible progress can begin!

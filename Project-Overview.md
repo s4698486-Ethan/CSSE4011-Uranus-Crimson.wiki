@@ -77,12 +77,12 @@ The algorithm used to determine the position of the turtle bot is data fusion is
 Data:
 -	Time of sound wave return from ultrasonic sensors
 -	Point cloud from LiDAR
--       Wheel Encoder Reading
+-	Wheel encoder readings
 
 Information:
 -	Distance information from ultrasonic sensors.
 -	(x, y) positions of neighbouring “objects” with respect to the turtlebot, processed through library packages
--       Current orientation and velocity of the TurtleBot from wheel encoders
+-	Current orientation and velocity from wheel encoders
 
 Knowledge:
 -	In normal mode, distance information corresponds to velocity of both wheel pairs within the turtlebot, whether in gesture mode or normal mode.

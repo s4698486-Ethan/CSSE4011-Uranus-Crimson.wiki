@@ -71,16 +71,18 @@ The algorithm used to determine the position of the turtle bot is data fusion is
 (Source: Franklin, W, 2020)
 
 ## DIKW
-![image](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/141535269/96a741ba-ff70-4afe-b505-1461a604da92)
+![dikw drawio](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/159104045/b46f9754-44f6-4ad4-9973-f548e904ca55)
 
 
 Data:
 -	Time of sound wave return from ultrasonic sensors
 -	Point cloud from LiDAR
+-       Wheel Encoder Reading
 
 Information:
 -	Distance information from ultrasonic sensors.
 -	(x, y) positions of neighbouring “objects” with respect to the turtlebot, processed through library packages
+-       Current orientation and velocity of the TurtleBot from wheel encoders
 
 Knowledge:
 -	In normal mode, distance information corresponds to velocity of both wheel pairs within the turtlebot, whether in gesture mode or normal mode.

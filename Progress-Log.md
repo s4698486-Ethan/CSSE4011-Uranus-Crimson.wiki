@@ -1,4 +1,8 @@
 # Uranus Crimson Project Progress
+## 30/04/2024
+* Added (untested) detection for gesture control, which will be UART'd into the core. This is provided in the code committed today.
+
+
 ## 26/04/2024
 * M5 Core grid position display set up
 

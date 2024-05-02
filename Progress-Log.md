@@ -1,6 +1,6 @@
 # Uranus Crimson Project Progress
 ## 02/05/2024
-* Adds (untested) driving for the turtlebot, including functionality for certain gestures and other stuff.
+* Adds (untested) driving for the turtlebot, including functionality for certain gestures and other stuff. Will test tomorrow provided turtlebot is available.
 
 ## 30/04/2024
 * Added (untested) detection for gesture control, which will be UART'd into the core. This is provided in the code committed today.

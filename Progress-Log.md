@@ -1,4 +1,13 @@
 # Uranus Crimson Project Progress
+
+## 10/05/2024
+* Remote operation of turtlebot operational
+* Created python script to create ROS node which can publish movement commands to turtlebot
+* Ultrasonic input directed to python ROS node to control turtlebot
+
+## 07/05/2024
+* Inital ROS setup & telemetry control tested. Remote control not working at this stage.
+
 ## 02/05/2024
 * Adds (untested) driving for the turtlebot, including functionality for certain gestures and other stuff. Will test tomorrow provided turtlebot is available.
 

@@ -3,6 +3,9 @@
 ## 14/05/2024
 * All gestures operational. Successfully reads in patterns of ultrasonic distances and converts these to the 5 different gestures
   which are UART'd to M5Core and displayed on the Core, ready to be MQTTd to the turtlebot.
+![image](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/141535269/dbded438-154b-42af-ab29-b2f30bcdb9ae)
+![image](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/141535269/22f9c409-359f-4299-aa71-7372ddfd8950)
+![image](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/141535269/f7876ba7-50cf-448e-8f17-f0e8dd2f58f0)
 
 ## 12/05/2024
 * Wrote and tested python script to get turtlebot position via subscription to odomotery topic. Tested with gazebo simulation

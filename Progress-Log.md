@@ -1,4 +1,6 @@
 # Uranus Crimson Project Progress
+## 12/05/2024
+* Wrote and tested python script to get turtlebot position via subscription to odomotery topic. Tested with gazebo simulation
 
 ## 10/05/2024
 * Remote operation of turtlebot operational

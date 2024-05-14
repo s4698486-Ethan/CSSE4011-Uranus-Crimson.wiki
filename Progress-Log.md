@@ -1,4 +1,9 @@
 # Uranus Crimson Project Progress
+
+## 14/05/2024
+* All gestures operational. Successfully reads in patterns of ultrasonic distances and converts these to the 5 different gestures
+  which are UART'd to M5Core and displayed on the Core, ready to be MQTTd to the turtlebot.
+
 ## 12/05/2024
 * Wrote and tested python script to get turtlebot position via subscription to odomotery topic. Tested with gazebo simulation
 

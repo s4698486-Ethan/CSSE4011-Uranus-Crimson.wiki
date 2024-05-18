@@ -41,7 +41,7 @@ Note also that both Nucleo boards will be used, as they are both individually ti
 ## Sensor Integration
 
 ### Sensors Used
-LiDAR, and two ultrasonic sensors.
+LiDAR, Wheel encoders and two ultrasonic sensors. 
 
 ### Data required
 Point cloud (from the LiDAR sensor) and distances from the ultrasonics.

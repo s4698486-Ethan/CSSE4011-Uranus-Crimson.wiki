@@ -16,7 +16,7 @@ Note also that both Nucleo boards will be used, as they are both individually ti
 
 -	Timing synchronisation of both ultrasonic sensors, specifically the ability for both ultrasonic sensors to detect changes in distance in relatively the same amount of time (required for gesture control). Success for this criteria is described by successfully measuring both sensors adapting to a significant change in distance within 0.5 seconds of each other.
 
--	The ability to enter gesture control mode. Specifically, the synchronised detection of both sensors reading a distance of <=5cm and the representation of the system being in "gesture mode" being reflected in the UI.
+-	The ability to enter gesture control mode. Specifically, the press of a button to switch modes and the representation of the system being in "gesture mode" being reflected in the UI.
 
 -	Motional capabilities of turtlebot, driven generally by the ultrasonic. Specifically, this criteria just requires each wheel pair of the turtlebot to move if the ultrasonic detects a "non-infinite" distance, and stop moving if no distance is recorded.
 

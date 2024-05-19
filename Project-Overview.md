@@ -20,7 +20,7 @@ Controlling a TurtleBot using ultrasonic proximity and gestures.
 
 -	Accurate detection and execution of gestures (such as moving hands in certain patterns between ultrasonic sensors at a fixed distance of ~1m). Upon detecting a gesture, the turtlebot successfully moves in a way described by this gesture. Success for this criteria is initially described by the turtlebot accurately responding to one gesture type (whilst simultaneously ignoring other non-gesture ultrasonic readings) and then will be described by the turtlebot correctly responding to all ~5 of our gesture types.
 
--       Localisation of the TurtleBot. Success for this criteria is indicated via accurate position estimate display in a 2x2 grid interface on the M5Core2.
+-	Localisation of the TurtleBot. Success for this criteria is indicated via accurate position estimate display in a 2x2 grid interface on the M5Core2.      
 
 -	Staying within the grid. Success for this criteria is described by the turtlebot automatically detecting that it has moved outside of the grid, and then turning around so that it can stay within the grid. Specifically, this means that it ignores gesture or ultrasonic input until the turtlebot is facing the direction to re-enter the grid.
 

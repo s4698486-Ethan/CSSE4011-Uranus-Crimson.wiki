@@ -7,7 +7,7 @@ Controlling a TurtleBot using ultrasonic proximity and gestures.
 
 ## Project System Overview.
 
-![image](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/141535269/c58b7ba0-3969-4a19-916c-7793a8a29d4c)
+![overview drawio (1)](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/159104045/7af190da-e193-4579-81b5-d20004781ddb)
 Note also that both Nucleo boards will be used, as they are both individually tied to one ultrasonic sensor which will be providing it with data via timers. Both of these nucleo boards will then be sending data by form of JSON to the M5Core
 
 

@@ -1,5 +1,9 @@
 # Uranus Crimson Project Progress
 
+## 19/05/2024
+* Finalises poster, alongside document containing configuration and reusability plans.
+* Creates manuals to aid ease of field deployment of this product.
+
 ## 14/05/2024
 * All gestures operational. Successfully reads in patterns of ultrasonic distances and converts these to the 5 different gestures
   which are UART'd to M5Core and displayed on the Core, ready to be MQTTd to the turtlebot.

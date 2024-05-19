@@ -9,9 +9,6 @@ Controlling a TurtleBot using ultrasonic proximity and gestures.
 
 ![overview drawio (1)](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/159104045/7af190da-e193-4579-81b5-d20004781ddb)
 
-Note also that both Nucleo boards will be used, as they are both individually tied to one ultrasonic sensor which will be providing it with data via timers. Both of these nucleo boards will then be sending data by form of JSON to the M5Core
-
-
 ## KPI
 -	Detection of proximity to ultrasonic sensor. Success for this criteria is described by having each ultrasonic sensor correctly display the distance it is reading on its user interface.
 

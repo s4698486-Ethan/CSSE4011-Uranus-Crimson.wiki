@@ -19,6 +19,8 @@
 ![image](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/141535269/dbded438-154b-42af-ab29-b2f30bcdb9ae)
 ![image](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/141535269/22f9c409-359f-4299-aa71-7372ddfd8950)
 ![image](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/141535269/f7876ba7-50cf-448e-8f17-f0e8dd2f58f0)
+* Video: Uploading 442483355_7720159718049073_5730720020420599728_n.mp4…
+
 
 ## 12/05/2024
 * Wrote and tested python script to get turtlebot position via subscription to odomotery topic. Tested with gazebo simulation

@@ -11,6 +11,7 @@
 
 ## 16/05/2024
 * Localisation display on m5 core
+* Wrote ROS Launch file to launch all necessary ROS nodes (nav2, slam_toolbox)
 
 ## 14/05/2024
 * All gestures operational. Successfully reads in patterns of ultrasonic distances and converts these to the 5 different gestures

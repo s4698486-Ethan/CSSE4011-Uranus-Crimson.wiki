@@ -61,7 +61,7 @@ Finally, this fused data will also be communicated back to the M5Core2 over MQTT
 ## Wireless Network Communication
 The Message Queueing Telemetry Transport (MQTT) protocol and ROS will be utilised to establish communication between the M5 core and TurtleBot. The M5 core will publish control data based on ultrasonic readings received serially from the nucleo board to the remote PC which sends commands via ROS to the TurtleBot. The TurtleBot will publish position and velocity data to the PC via ROS which then forwards to the M5 Core via MQTT.
 
-![network](https://github.com/s4698486-Ethan/CSSE4011-Minerva-Blue/assets/159104045/8f9f98c5-9dea-4d21-afbc-21746702eb75)
+![network drawio](https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/159104045/a78dfaca-f1c8-478b-bade-9abac19473d6)
 
 ## Algorithms Schemes used
 

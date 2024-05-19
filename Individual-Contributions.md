@@ -18,8 +18,8 @@ Hello my name is Mark Kandathiparambil and I am a proud member of Uranus-Crimson
 ## Henry Sommerville
 Hello, my name is Henry Sommerville, and I am a member of the CSSE4011 Team Uranus-Crimson. My primary role in the project was to develop and integrate the various firmware components to ensure smooth communication and functionality across multiple platforms. This involved programming on different microcontrollers and setting up communication protocols to facilitate data exchange and control. In addition, I played a significant role in debugging and refining the overall system. My specific contributions to the project are outlined below:
 * Developed code to read ultrasonic values on the Nucleo using Zephyr.
-* Implemented the UART communication interface between the Nucleo and the M5Core.
+* Implemented the UART communication interface between the Nucleo and the M5Core to transmit ultrasonic readings as well as gesture commands.
 * Programmed the overall logic and functionality for the M5Core.
-* Developed the MQTT communication interface between the M5Core and the Python. 
-* Designed the control logic for the Python software.
+* Developed the MQTT communication interface between the M5Core and the Python to transmit position data from the ROS transform listener to the M5Core to be displayed. 
+* Assisted in the core development of the Python software.
 * Assisted in debugging the entire project to ensure seamless operation.

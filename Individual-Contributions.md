@@ -1,2 +1,5 @@
 ## Deklan Scholler
 Hi, my name is Deklan Scholler, and I am apart of the team Uranus-Crimson my role was to help with mainly admin tasks and to help the programming side when required. From this I contributed the grid layout and TurtleBot drawing on the m5core2 display. I had also helped with debugging the written c code for the ultrasonic gesture detection that is used to detect the 5 gestures that our project has. I have also completed most of the project compatibility and field deployment plan as well as had completed most of the team project poster.
+
+## Ethan Laskowski
+Hi, my name is Ethan Laskowski and I am a part of the Uranus-Crimson team! My contributions to the team were creating the gesture identification code on the C/Nucleo board end, alongside outlining the TurtleBot's motional responses to these gestures and general motion. I also contributed to the setting up process of the TurtleBot, created the manuals and KPI conclusions file alongside editing the project compatibility/field development and poster.

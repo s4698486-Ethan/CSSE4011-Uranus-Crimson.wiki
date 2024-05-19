@@ -12,19 +12,17 @@ Controlling a TurtleBot using ultrasonic proximity and gestures.
 ## KPI
 -	Detection of proximity to ultrasonic sensor. 
 
--	The ability to enter gesture control mode. Specifically, the press of a button to switch modes and the representation of the system being in "gesture mode" being reflected in the UI.
-
--	Motional capabilities of turtlebot, driven generally by the ultrasonic. Specifically, this criteria just requires each wheel pair of the turtlebot to move if the ultrasonic detects a "non-infinite" distance, and stop moving if no distance is recorded.
-
 -	Speed control, modifiable by ultrasonic distances. Success is described by clear speed changes with increasing or decreasing the proximity to the ultrasonic sensor. Specifically, a smooth range of acceleration is experienced when slowly minimising the ultrasonic distance, up until maximal acceleration when the ultrasonic sensors read ~5cm. Further, response to these speed modifications must occur in real-time, with <1s of lag time permitted.
 
--	Direction, dependent on the distance reading of each ultrasonic sensor. For example, if the left ultrasonic reads distances of ~5cm and the right ultrasonic reads no distances, then there is a maximal left rotation, but if the right ultrasonic's distance reading is increasingly decreased, the rotation will be less left. Success is defined by experiencing smooth increase in one-directional rotation when decreasing the distance readings of one ultrasonic sensor, and then a smooth decrease in this same directional rotation as the distance readings of the other ultrasonic sensor decreased. Further, response to these directional modifications must occur in real-time, with <1s of lag time permitted.
+-	Directional control via ultrasonic sensor input. Success is defined by proportional changes in TurtleBot direction with respect to ultrasonic proximity.
 
--	Accurate detection of gestures (such as moving hands in certain patterns between ultrasonic sensors at a fixed distance of ~1m). Upon detecting a gesture, the turtlebot successfully moves in a way described by this gesture. Success for this criteria is initially described by the turtlebot accurately responding to one gesture type (whilst simultaneously ignoring other non-gesture ultrasonic readings) and then will be described by the turtlebot correctly responding to all ~5 of our gesture types.
+-	The ability to enter gesture control mode. Specifically, the press of a button to switch modes and the representation of the system being in "gesture mode" being reflected in the UI.
+
+-	Accurate detection and execution of gestures (such as moving hands in certain patterns between ultrasonic sensors at a fixed distance of ~1m). Upon detecting a gesture, the turtlebot successfully moves in a way described by this gesture. Success for this criteria is initially described by the turtlebot accurately responding to one gesture type (whilst simultaneously ignoring other non-gesture ultrasonic readings) and then will be described by the turtlebot correctly responding to all ~5 of our gesture types.
+
+-       Localisation of the TurtleBot. Success for this criteria is indicated via accurate position estimate display in a 2x2 grid interface on the M5Core2.
 
 -	Staying within the grid. Success for this criteria is described by the turtlebot automatically detecting that it has moved outside of the grid, and then turning around so that it can stay within the grid. Specifically, this means that it ignores gesture or ultrasonic input until the turtlebot is facing the direction to re-enter the grid.
-
--	Displaying on an M5Core2. Position of the turtlebot displayed in a UI representation of the grid.  Success is defined by accurately representing the turtlebot’s position in the grid.
 
 
 

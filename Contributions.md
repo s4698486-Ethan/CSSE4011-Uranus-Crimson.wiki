@@ -1,1 +1,0 @@
-Contributions done by each team member:

@@ -4,6 +4,14 @@
 * Finalises poster, alongside document containing configuration and reusability plans.
 * Creates manuals to aid ease of field deployment of this product.
 
+## 17/05/2024
+* Localisation updated to use slam toolbox transform to map frame incorporating LiDAR
+* Turtlebot turns around if 2x2 bounds are reached
+* Gesture sequence and velocity refined
+
+## 16/05/2024
+* Localisation display on m5 core
+
 ## 14/05/2024
 * All gestures operational. Successfully reads in patterns of ultrasonic distances and converts these to the 5 different gestures
   which are UART'd to M5Core and displayed on the Core, ready to be MQTTd to the turtlebot.

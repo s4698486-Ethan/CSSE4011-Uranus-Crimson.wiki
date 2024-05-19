@@ -27,6 +27,7 @@
 * Remote operation of turtlebot operational
 * Created python script to create ROS node which can publish movement commands to turtlebot
 * Ultrasonic input directed to python ROS node to control turtlebot
+https://github.com/s4698486-Ethan/CSSE4011-Uranus-Crimson/assets/159104045/6722e9e8-667f-45ed-9372-e39b4be39a75
 
 ## 07/05/2024
 * Inital ROS setup & telemetry control tested. Remote control not working at this stage.

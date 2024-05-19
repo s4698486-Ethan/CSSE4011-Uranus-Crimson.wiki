@@ -23,3 +23,5 @@ Hello, my name is Henry Sommerville, and I am a member of the CSSE4011 Team Uran
 * Developed the MQTT communication interface between the M5Core and the Python to transmit position data from the ROS transform listener to the M5Core to be displayed. 
 * Assisted in the core development of the Python software.
 * Assisted in debugging the entire project to ensure seamless operation.
+* Assisted in writing the Project configurability and Field deployment document.
+* Edited the projects KPI conclusion document. 
